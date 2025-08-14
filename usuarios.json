@@ -1,0 +1,26 @@
+[
+    {
+        "nome": "vitor",
+        "email": "vitor_gabriel@gmail.com",
+        "idade": "21",
+        "senha": "123"
+    },
+    {
+        "nome": "joao",
+        "email": "teste@teste.com",
+        "idade": "15",
+        "senha": "12345"
+    },
+    {
+        "nome": "vitor",
+        "email": "teste@teste.com",
+        "idade": "21",
+        "senha": "123"
+    },
+    {
+        "nome": "vitor",
+        "email": "teste@teste.com",
+        "idade": "21",
+        "senha": "12345"
+    }
+]

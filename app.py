@@ -219,4 +219,4 @@ def atualizar_usuario(id):
 # ---------- Execução ----------
 if __name__ == "__main__":
     # debug=True apenas em desenvolvimento
-    app.run(debug=True)
+    app.run(host='0.0.0.0', debug=False)

@@ -1,39 +1,66 @@
-*{
+* {
     box-sizing: border-box;
     padding: 0;
     margin: 0;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-.container{
+/* Container principal com gradiente */
+.container {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100vw;
     height: 100vh;
-    background-image: linear-gradient(to right, rgb(74, 74, 210), rgb(160, 40, 40));
+    background: linear-gradient(135deg, rgb(74, 74, 210), rgb(160, 40, 40));
+    padding: 20px;
 }
 
-.centro{
+/* Área central */
+.centro {
     display: flex;
-    border-radius: 10px;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    flex-direction: column;
     gap: 20px;
-    height: 50vh;
-    width: 20vw;
+    padding: 30px 20px;
+    border-radius: 12px;
     background-color: rgb(237, 236, 231);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 350px;
+    width: 100%;
+    min-height: 300px;
 }
 
-input{
+/* Campos de entrada */
+input {
     border-radius: 18px;
-    height: 30px;
-    width: 160px;
-    border: none;
+    height: 35px;
+    padding: 0 12px;
+    width: 100%;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
 }
 
-.inputs{
+/* Efeito ao focar no campo */
+input:focus {
+    outline: none;
+    border-color: rgb(74, 74, 210);
+    box-shadow: 0 0 5px rgba(74, 74, 210, 0.5);
+}
+
+/* Container dos inputs */
+.inputs {
     display: flex;
     flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+/* Ajustes responsivos */
+@media (max-width: 500px) {
+    .centro {
+        width: 100%;
+        max-width: 90%;
+        padding: 20px;
+    }
 }

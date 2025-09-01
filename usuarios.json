@@ -1,26 +1,18 @@
 [
     {
-        "nome": "vitor",
-        "email": "vitor_gabriel@gmail.com",
-        "idade": "21",
-        "senha": "123"
+        "id": 3,
+        "nome": "Joao",
+        "cpf": "000",
+        "idade": "18",
+        "email": "joao@joao.com",
+        "senha": "678"
     },
     {
-        "nome": "joao",
+        "id": 4,
+        "nome": "Kauan",
+        "cpf": "704",
+        "idade": "22",
         "email": "teste@teste.com",
-        "idade": "15",
-        "senha": "12345"
-    },
-    {
-        "nome": "vitor",
-        "email": "teste@teste.com",
-        "idade": "21",
-        "senha": "123"
-    },
-    {
-        "nome": "vitor",
-        "email": "teste@teste.com",
-        "idade": "21",
         "senha": "12345"
     }
 ]

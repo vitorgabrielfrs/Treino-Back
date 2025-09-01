@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    background-image: linear-gradient(to right, #f2a0a0, #7335c5);
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+    margin-bottom: 30px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1000px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+th {
+    background-color: #6a0dad;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 1rem;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1e4ff;
+    transition: 0.3s;
+}
+
+/* Botões */
+.excluir-btn, .editar-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.3s ease;
+    margin-right: 5px;
+}
+
+/* Botão excluir */
+.excluir-btn {
+    background-color: #e63946;
+    color: white;
+}
+.excluir-btn:hover {
+    background-color: #c53030;
+    transform: scale(1.05);
+}
+
+/* Botão editar */
+.editar-btn {
+    background-color: #1d4ed8;
+    color: white;
+}
+.editar-btn:hover {
+    background-color: #1e40af;
+    transform: scale(1.05);
+}
+
+/* --- Modal de edição --- */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.modal-content h2 {
+    margin-bottom: 15px;
+    color: #6a0dad;
+}
+
+.modal-content label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.modal-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.modal-actions button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-cancelar {
+    background-color: #aaa;
+    color: white;
+}
+.btn-cancelar:hover {
+    background-color: #888;
+}
+
+.btn-salvar {
+    background-color: #6a0dad;
+    color: white;
+}
+.btn-salvar:hover {
+    background-color: #4b0082;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    table {
+        font-size: 0.85rem;
+    }
+    th, td {
+        padding: 8px;
+    }
+    h1 {
+        font-size: 1.4rem;
+    }
+}
